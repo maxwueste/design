@@ -1159,9 +1159,8 @@ a.link:after {
     height: 5px;
   }
 
-  header {
+  header, #statement, #circle_container, #portfolio {
     min-height: calc(100dvh + 24px);
-    grid-template-rows: auto 1fr auto;
   }
 
   .logo {
@@ -1196,15 +1195,14 @@ a.link:after {
   }
 
   .box_3 {
-    margin: 40px 20px 0 0;
-    max-width: 50%;
+    margin: 40px 25px 0 0;
+    max-width: 53%;
     height: auto;
     grid-column: 1/4;
     grid-row: 1/2;
     align-items: start;
     justify-content: start;
     text-align: start;
-    border: 1px solid salmon;
   }
 
   .box_4 {
@@ -1218,8 +1216,8 @@ a.link:after {
   }
 
   #random_quotes {
-    font-size: 27px;
-    line-height: 31px;
+    font-size: 34px;
+    line-height: 38px;
     letter-spacing: 0;
   }
 
