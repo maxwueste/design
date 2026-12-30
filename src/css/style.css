@@ -796,6 +796,7 @@ a.link:after {
   h2 {
     font-size: 110px;
     line-height: 118px;
+    hyphens: none;
   }
 
   .break-after::after {
@@ -943,7 +944,7 @@ a.link:after {
 
   .additional_text {
     margin-top: 0;
-    margin-bottom: 10%;
+    margin-bottom: 15%;
     align-self: end;
   }
 
@@ -996,8 +997,8 @@ a.link:after {
   }
 
   #random_quotes {
-    font-size: 34px;
-    line-height: 40px;
+    font-size: 38px;
+    line-height: 42px;
     hyphens: none;
   }
 
@@ -1117,6 +1118,7 @@ a.link:after {
   h2 {
     font-size: 100px;
     line-height: 104px;
+    hyphens: none;
   }
 
   .break-after::after {
@@ -1139,6 +1141,7 @@ a.link:after {
   h2 {
     font-size: 60px;
     line-height: 62px;
+    hyphens: none;
   }
 
   h3 {
@@ -1164,7 +1167,7 @@ a.link:after {
   .logo {
     top: 20px;
     margin-top: 20px;
-    max-width: 150px;
+    max-width: 180px;
   }
 
   .intro_text {
