@@ -1143,12 +1143,12 @@ a.link:after {
 
   h3 {
     margin: 0;
-    font-size: 17px;
+    font-size: 24px;
     line-height: 22px;
   }
 
   h4 {
-    font-size: 17px;
+    font-size: 24px;
     line-height: 20px;
   }
 
@@ -1172,8 +1172,14 @@ a.link:after {
     align-self: center;
   }
 
+    .break-after::after {
+    content: "";
+  }
+
   .additional_text {
-    margin: 0 0 24px;
+    margin-top: 0;
+    margin-bottom: 10%;
+    align-self: end;
     min-height: 0;
   }
 
