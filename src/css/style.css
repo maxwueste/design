@@ -1139,15 +1139,15 @@ a.link:after {
 /* Smartphones (landscape) ----------- */
 @media only screen and (max-height: 500px) and (orientation: landscape) {
   h2 {
-    font-size: 60px;
-    line-height: 62px;
+    font-size: 64px;
+    line-height: 68px;
     hyphens: none;
   }
 
   h3 {
     margin: 0;
     font-size: 24px;
-    line-height: 22px;
+    line-height: 28px;
   }
 
   h4 {
@@ -1195,30 +1195,26 @@ a.link:after {
     grid-row: 1/3;
   }
 
-  .box_3,
-  .box_4 {
-    grid-column: 1/3;
-    justify-self: end;
-    width: 38%;
-    max-width: 38%;
-    margin: 0 4% 0 0;
-  }
-
   .box_3 {
+    margin: 40px 20px 0 0;
+    max-width: 50%;
+    height: auto;
+    grid-column: 1/4;
     grid-row: 1/2;
-    align-items: center;
+    align-items: start;
+    justify-content: start;
+    text-align: start;
+    border: 1px solid salmon;
   }
 
   .box_4 {
     grid-row: 2/3;
-    padding-bottom: 24px;
+    padding-bottom: 5%;
     justify-content: start;
   }
 
   .box_4 h3 {
-    text-align: left;
-    font-size: 14px;
-    line-height: 19px;
+    text-align: center;
   }
 
   #random_quotes {
@@ -1227,8 +1223,12 @@ a.link:after {
     letter-spacing: 0;
   }
 
-  #random_quotes:after {
-    display: none;
+   #random_quotes:after {
+    width: 40%;
+    left: -5%;
+    right: 0%;
+    bottom: -25px;
+    height: 1.2px;
   }
 
   #circle_container {
