@@ -283,6 +283,11 @@ svg {
   justify-content: center;
 }
 
+.break-after::after {
+  content: "\A"; 
+  white-space: pre;
+}
+
 .additional_text {
   margin-bottom: 5%;
   grid-column: 1/2;
@@ -791,6 +796,10 @@ a.link:after {
     line-height: 118px;
   }
 
+  .break-after::after {
+    content: "";
+  }
+
   h3 {
     font-size: 30px;
     line-height: 36px;
@@ -1106,6 +1115,10 @@ a.link:after {
   h2 {
     font-size: 100px;
     line-height: 104px;
+  }
+
+  .break-after::after {
+    content: "";
   }
 
   h3 {
