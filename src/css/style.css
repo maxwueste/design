@@ -1197,7 +1197,7 @@ a.link:after {
 
   .additional_text {
     margin-top: 0;
-    margin-bottom: 10%;
+    margin-bottom: 8%;
     align-self: end;
     min-height: 0;
   }
@@ -1212,7 +1212,7 @@ a.link:after {
   }
 
   .box_3 {
-    margin: 40px 25px 0 0;
+    margin: 40px 20px 0 0;
     max-width: 53%;
     height: auto;
     grid-column: 1/4;
@@ -1224,7 +1224,7 @@ a.link:after {
 
   .box_4 {
     grid-row: 2/3;
-    padding-bottom: 5%;
+    padding-bottom: 8%;
     justify-content: start;
   }
 
