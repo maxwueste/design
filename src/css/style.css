@@ -55,6 +55,8 @@ html {
   scrollbar-width: none;
   scroll-snap-type: y mandatory;
   overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 * {
@@ -1155,6 +1157,7 @@ a.link:after {
   }
 
   header {
+    min-height: calc(100dvh + 24px);
     grid-template-rows: auto 1fr auto;
   }
 
